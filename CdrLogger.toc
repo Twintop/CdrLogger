@@ -1,10 +1,10 @@
-## Interface: 120105
+## Interface: 120105, 120107
 ## Title: Cooldown Reduction Logger
 ## Author: Twintop
 ## X-AuthorServer: Frostmourne-US/OCE
-## Version: 12.1.5.0
+## Version: 12.1.7.0
 ## X-ReleaseType: release
-## X-ReleaseDate: November 02, 2026
+## X-ReleaseDate: 2026-11-30
 ## SavedVariables: CdrLoggerSettings
 ## DefaultState: enabled
 ## Notes: Logs events for spells or items that are affected by cooldown reduction effects, and, buff duration/stack count changes.
